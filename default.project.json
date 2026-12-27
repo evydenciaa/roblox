@@ -1,0 +1,50 @@
+{
+  "name": "Linha13",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "StationGame": { "$path": "src/server" }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "StationUI": { "$path": "src/client" }
+      }
+    },
+    "Workspace": {
+      "$properties": { "StreamingEnabled": false },
+      "Platform": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [40, 1, 80],
+          "Position": [0, -0.5, 0],
+          "Material": "Concrete",
+          "Color": [0.185, 0.21, 0.23]
+        }
+      },
+      "Arrival": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Neutral": true,
+          "Duration": 0,
+          "Transparency": 1,
+          "CanCollide": false,
+          "Size": [6, 0.2, 4],
+          "Position": [0, 0.1, 29]
+        }
+      }
+    },
+    "Lighting": {
+      "$properties": {
+        "ClockTime": 0,
+        "Brightness": 1.2,
+        "Ambient": [0.22, 0.225, 0.29],
+        "OutdoorAmbient": [0.14, 0.15, 0.22],
+        "FogColor": [0.05, 0.095, 0.11],
+        "FogStart": 28,
+        "FogEnd": 88
+      }
+    }
+  }
+}
